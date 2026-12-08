@@ -22,3 +22,5 @@ __pycache__/
 .vscode/
 .idea/
 *.swp
+# iCloud Drive lock file
+20000

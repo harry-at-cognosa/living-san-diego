@@ -1,3 +1,8 @@
+> **This fork is Living San Diego**, a San Diego built on the Living Boston engine. The city is in
+> [`cities/san-diego/`](cities/san-diego); it is at an early stage and collaborators are welcome.
+> A personal, open-source project by Harry Layman, not affiliated with CogWrite Semantic Technologies or its product Cognosa.
+> Everything below is the upstream [Living Boston](https://github.com/RealMithrandir/living-boston) README.
+
 # Living Boston
 
 **A miniature Boston that runs on the real city's data.** Trains, buses, ships and planes move where they really are.

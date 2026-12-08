@@ -1,0 +1,42 @@
+{
+  "v": 1,
+  "id": "san-diego",
+  "name": "San Diego",
+  "title": "Living San Diego",
+  "region": "San Diego",
+  "description": "A miniature San Diego that runs on the real city's data.",
+  "tz": "America/Los_Angeles",
+  "center": { "lat": 32.7157, "lon": -117.1611 },
+  "bounds": { "south": 32.5898, "west": -117.3106, "north": 32.8416, "east": -117.0116 },
+  "air": { "lat": 32.73, "lon": -117.19, "nm": 40 },
+  "airport": {
+    "icao": "KSAN",
+    "iata": "SAN",
+    "name": "San Diego",
+    "lat": 32.7336,
+    "lon": -117.19,
+    "groundM": 5,
+    "geoidM": 0,
+    "runways": [
+      ["09", 32.737129, -117.204371, "27", 32.730004, -117.17499]
+    ]
+  },
+  "view": {
+    "open": { "x": 0, "z": 600, "dist": 5200, "az": 20, "tilt": 30 },
+    "openPhone": { "x": 0, "z": 600, "dist": 6800, "az": 20, "tilt": 32 }
+  },
+  "places": [
+    [
+      "Centre",
+      { "x": 0, "z": 0, "dist": 4500, "az": 20, "tilt": 36 }
+    ],
+    [
+      "Whole city",
+      { "x": 0, "z": 0, "dist": 30800, "az": 0, "tilt": 50 }
+    ]
+  ],
+  "text": {
+    "standing": "A personal, open-source experiment. Not affiliated with CogWrite Semantic Technologies or its product Cognosa, and not affiliated with or endorsed by any data provider. Not for navigation, safety or travel decisions."
+  },
+  "by": { "name": "Harry Layman", "url": "https://github.com/harry-at-cognosa" }
+}
