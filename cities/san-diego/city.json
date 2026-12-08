@@ -7,7 +7,7 @@
   "description": "A miniature San Diego that runs on the real city's data.",
   "tz": "America/Los_Angeles",
   "center": { "lat": 32.7157, "lon": -117.1611 },
-  "bounds": { "south": 32.5898, "west": -117.3106, "north": 32.8416, "east": -117.0116 },
+  "bounds": { "south": 32.5898, "west": -117.3106, "north": 32.9, "east": -117.0116 },
   "air": { "lat": 32.73, "lon": -117.19, "nm": 40 },
   "airport": {
     "icao": "KSAN",
