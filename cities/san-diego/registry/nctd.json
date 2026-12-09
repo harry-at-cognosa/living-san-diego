@@ -1,0 +1,27 @@
+[
+ {
+  "id": "transit-nctd",
+  "name": "NCTD COASTER, SPRINTER and BREEZE",
+  "provider": "North County Transit District, served by Swiftly",
+  "category": "transit",
+  "docs": "https://realtime-docs.goswift.ly/",
+  "endpoint": "https://api.goswift.ly/real-time/nctd/gtfs-rt-vehicle-positions",
+  "dataType": "GTFS-realtime vehicle positions",
+  "coverage": "North San Diego County, and the COASTER line south to Santa Fe Depot. Most of the district lies north of this city's bounds.",
+  "auth": "free key in an authorization header, by request form and licence agreement",
+  "pricing": "free",
+  "rateLimit": "180 requests per 15 minutes; polled every 20 s",
+  "updateFrequency": "seconds",
+  "observedLatency": null,
+  "license": "Swiftly API License terms, agreed on request of the key",
+  "class": "live",
+  "status": "needs-key",
+  "tested": {
+   "at": "2026-12-09",
+   "result": "HTTP 200 with a newly issued key: vehicle positions, trip updates and alerts all answered with protobuf."
+  },
+  "limitations": "Only vehicles inside the city bounds are shown. Vehicles reporting no route or trip are left out as out of service. Trip updates and alerts are enabled on the key but not used. The static GTFS at lfportal.nctd.org/staticGTFS/google_transit.zip needs no key and draws the lines.",
+  "adapter": "cities/san-diego/adapters/transit/nctd.ts",
+  "activation": "NCTD_API_KEY in .env"
+ }
+]
